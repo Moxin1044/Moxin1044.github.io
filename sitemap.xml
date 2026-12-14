@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://moxin1044.github.io/posts/b9f2/</loc>
+    
+    <lastmod>2026-12-14</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://moxin1044.github.io/posts/7d3a/</loc>
     
     <lastmod>2026-12-14</lastmod>
@@ -2527,6 +2536,27 @@
   
   <url>
     <loc>https://moxin1044.github.io/tags/Android/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://moxin1044.github.io/tags/%E8%B5%9B%E5%90%8E%E5%A4%8D%E7%9B%98/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://moxin1044.github.io/tags/%E5%91%BD%E9%A2%98/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://moxin1044.github.io/tags/%E7%AB%9E%E8%B5%9B%E8%BF%90%E8%90%A5/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
