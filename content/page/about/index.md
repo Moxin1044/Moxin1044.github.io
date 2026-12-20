@@ -2,6 +2,7 @@
 title: "关于"
 slug: "about"
 layout: "page"
+comments: false
 menu:
     main:
         weight: -80

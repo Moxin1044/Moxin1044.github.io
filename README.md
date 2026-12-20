@@ -43,3 +43,11 @@ front matter 常用：`title`、`date`、`tags`、`categories`、`image`（封�
 - 仓库 Settings → Pages → Source 为 **GitHub Actions**（`build_type=workflow`）。
 - 旧站（Hexo 构建成品）完整备份在 `/home/moxin/Work/backups/Moxin1044.github.io.git`（mirror，含 main/master 历史）。
 - 回滚旧站：用 mirror 里的 main 强制推回仓库，并把 Pages Source 改回 Deploy from a branch `/`。
+
+## 评论
+
+评论区基于 **utterances**（GitHub Issues）：`hugo.toml` 里 `params.comments.provider = "utterances"`，`repo = "Moxin1044/Moxin1044.github.io"`、`issueTerm = "pathname"`、`label = "comment"`。
+
+- 每篇文章首次有人评论时，utterances 自动在该仓库建一个标题为文章 pathname 的 Issue，评论即 Issue 回复；`comment` 标签便于筛选。
+- 需要仓库已安装 GitHub App **utterances**（https://github.com/apps/utterances），并把该仓库授权给它，否则会提示未安装、无法登录评论。
+- 关于页通过 front matter `comments: false` 关闭评论区。
