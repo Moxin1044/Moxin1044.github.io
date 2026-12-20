@@ -37,6 +37,9 @@ front matter 常用：`title`、`date`、`tags`、`categories`、`image`（封�
 
 ## 发布
 
-1. `git init -b main` 推送到 `Moxin1044/blog`（项目页）或替换 `Moxin1044.github.io`（用户主页，替换前确认备份）。
-2. 项目页需把 `hugo.toml` 的 `baseURL` 改成 `https://moxin1044.github.io/blog/`。
-3. 仓库 Settings → Pages → Source 选 GitHub Actions。
+已部署到 `https://moxin1044.github.io/`（仓库 `Moxin1044/Moxin1044.github.io`，main 分支存站点源码，GitHub Actions 构建并发布）。
+
+- 推送 `main` 即自动触发 `.github/workflows/pages.yml`（Hugo 0.172.3 + Dart Sass 1.109.0 → build → deploy-pages）。
+- 仓库 Settings → Pages → Source 为 **GitHub Actions**（`build_type=workflow`）。
+- 旧站（Hexo 构建成品）完整备份在 `/home/moxin/Work/backups/Moxin1044.github.io.git`（mirror，含 main/master 历史）。
+- 回滚旧站：用 mirror 里的 main 强制推回仓库，并把 Pages Source 改回 Deploy from a branch `/`。
