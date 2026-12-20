@@ -1,4 +1,4 @@
-name: Deploy Hugo (FixIt) to GitHub Pages
+name: Deploy Hugo (Stack) to GitHub Pages
 
 on:
   push:
@@ -31,8 +31,10 @@ jobs:
       - name: Install Dart Sass
         run: |
           wget -q -O sass.tar.gz "https://github.com/sass/dart-sass/releases/download/${DART_SASS_VERSION}/dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz"
-          sudo tar xzf sass.tar.gz -C /opt
-          sudo ln -sf /opt/dart-sass-${DART_SASS_VERSION}/sass /usr/local/bin/sass
+          sudo mkdir -p /opt/dart-sass
+          sudo tar xzf sass.tar.gz -C /opt/dart-sass
+          sudo ln -sf /opt/dart-sass/sass /usr/local/bin/sass
+          sass --version
 
       - uses: actions/configure-pages@v5
         id: pages
