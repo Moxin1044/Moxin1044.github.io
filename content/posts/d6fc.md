@@ -12,6 +12,7 @@ categories:
   - 竞赛
 url: /posts/d6fc/
 image: "/attachments/Pasted%20image%2020251026000133.png"
+cover: "/attachments/Pasted%20image%2020251026000133.png"
 ---
 
 # Web

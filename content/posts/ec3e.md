@@ -12,6 +12,7 @@ categories:
   - CRYPTO
 url: /posts/ec3e/
 image: "/attachments/Pasted%20image%2020251028014357.png"
+cover: "/attachments/Pasted%20image%2020251028014357.png"
 ---
 
 # 题目描述

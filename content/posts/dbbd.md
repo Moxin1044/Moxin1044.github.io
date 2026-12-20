@@ -13,6 +13,7 @@ categories:
   - 算法
 url: /posts/dbbd/
 image: "/attachments/image-20251026145910008.png"
+cover: "/attachments/image-20251026145910008.png"
 ---
 
 给你一个整数 `x` ，如果 `x` 是一个回文整数，返回 `true` ；否则，返回 `false` 。

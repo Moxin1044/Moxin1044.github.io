@@ -9,6 +9,7 @@ categories:
   - Hexo使用
 url: /posts/ddad/
 image: "/../attachments/Pasted%20image%2020251022232140.png"
+cover: "/../attachments/Pasted%20image%2020251022232140.png"
 ---
 
 # 说明

@@ -12,6 +12,7 @@ categories:
   - PWN
 url: /posts/3ada/
 image: "/attachments/image-20251026152033779.png"
+cover: "/attachments/image-20251026152033779.png"
 ---
 
 # 题目信息

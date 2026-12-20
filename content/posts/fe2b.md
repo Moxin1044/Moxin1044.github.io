@@ -14,6 +14,7 @@ categories:
   - 漏洞分析
 url: /posts/fe2b/
 image: "/attachments/figFD1_%E4%B8%89%E4%B8%AA%E5%8F%82%E6%95%B0%E5%8F%AA%E6%A0%A1%E9%AA%8C%E4%B8%80%E4%B8%AA.png"
+cover: "/attachments/figFD1_%E4%B8%89%E4%B8%AA%E5%8F%82%E6%95%B0%E5%8F%AA%E6%A0%A1%E9%AA%8C%E4%B8%80%E4%B8%AA.png"
 ---
 
 飞秋 3.0.0.2 在处理图片和文件的分片接收时，会用三个取自网络报文的数值做内存操作：分配大小、目的偏移、拷贝长度。这三项都没有边界校验。任意一台与目标网络可达的主机发送一个构造报文，就能造成堆越界写，进程随后以 `0xC0000374`（`STATUS_HEAP_CORRUPTION`）终止。

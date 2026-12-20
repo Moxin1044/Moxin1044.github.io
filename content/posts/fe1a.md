@@ -14,6 +14,7 @@ categories:
   - 漏洞分析
 url: /posts/fe1a/
 image: "/attachments/figFQ1_%E6%8A%A5%E6%96%87%E7%BB%93%E6%9E%84%E4%B8%8E%E5%85%B3%E9%94%AE%E5%AD%97%E6%AE%B5.png"
+cover: "/attachments/figFQ1_%E6%8A%A5%E6%96%87%E7%BB%93%E6%9E%84%E4%B8%8E%E5%85%B3%E9%94%AE%E5%AD%97%E6%AE%B5.png"
 ---
 
 飞秋（FeiQ）是一款局域网即时通讯工具，在机房、教室和不少单位的内部办公网里还在使用。它装完即可使用，不需要服务器和账号，同一网段内的机器会自动出现在好友列表里，通信走 UDP 2425。

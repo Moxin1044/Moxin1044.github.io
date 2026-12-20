@@ -12,6 +12,7 @@ categories:
   - CRYPTO
 url: /posts/b3cd/
 image: "/attachments/Pasted%20image%2020251027031107.png"
+cover: "/attachments/Pasted%20image%2020251027031107.png"
 ---
 
 # 题目描述

@@ -12,6 +12,7 @@ categories:
   - CRYPTO
 url: /posts/df7f/
 image: "/attachments/Pasted%20image%2020251028012434.png"
+cover: "/attachments/Pasted%20image%2020251028012434.png"
 ---
 
 # 题目描述

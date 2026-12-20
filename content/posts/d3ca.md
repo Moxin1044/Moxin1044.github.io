@@ -12,6 +12,7 @@ categories:
   - CRYPTO
 url: /posts/d3ca/
 image: "/attachments/image-20251027030746580.png"
+cover: "/attachments/image-20251027030746580.png"
 ---
 
 # 题目描述

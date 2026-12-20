@@ -16,6 +16,7 @@ categories:
   - 桌面
 url: /posts/ba4f/
 image: "/attachments/todesk-wayland-01-dialog-after.png"
+cover: "/attachments/todesk-wayland-01-dialog-after.png"
 ---
 
 # 前言

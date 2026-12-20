@@ -15,6 +15,7 @@ categories:
   - 机器学习
 url: /posts/ffee/
 image: "/attachments/fig1_%E9%AA%8C%E8%AF%81%E7%A0%81%E4%B8%8E%E5%88%87%E5%88%86.png"
+cover: "/attachments/fig1_%E9%AA%8C%E8%AF%81%E7%A0%81%E4%B8%8E%E5%88%87%E5%88%86.png"
 ---
 
 # 从图片验证码到字符识别：YOLO 模型在验证码识别中的实践

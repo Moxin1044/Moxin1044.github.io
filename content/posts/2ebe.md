@@ -12,6 +12,7 @@ categories:
   - REVERSE
 url: /posts/2ebe/
 image: "/attachments/image-20251026222115290.png"
+cover: "/attachments/image-20251026222115290.png"
 ---
 
 # 题目信息

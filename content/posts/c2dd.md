@@ -14,6 +14,7 @@ categories:
   - 数据库
 url: /posts/c2dd/
 image: "/attachments/image-20251026050716299.png"
+cover: "/attachments/image-20251026050716299.png"
 ---
 
 表：`Logs`
