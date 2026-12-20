@@ -65,7 +65,13 @@ timeZone = "Asia/Shanghai"
         page = [{ type = "toc" }]
 
     [params.comments]
-        enabled = false
+        enabled = true
+        provider = "utterances"
+
+        [params.comments.utterances]
+            repo = "Moxin1044/Moxin1044.github.io"
+            issueTerm = "pathname"
+            label = "comment"
 
 [[social]]
     identifier = "github"
