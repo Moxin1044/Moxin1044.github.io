@@ -1,0 +1,99 @@
+baseURL = "https://moxin1044.github.io/"
+locale = "zh-cn"
+title = "末心的笔记"
+theme = "stack"
+defaultContentLanguage = "zh-cn"
+hasCJKLanguage = true
+enableRobotsTXT = true
+timeZone = "Asia/Shanghai"
+
+[pagination]
+    pagerSize = 8
+
+[permalinks]
+    page = "/:slug/"
+
+[markup]
+    [markup.highlight]
+        noClasses = false
+        lineNos = false
+    [markup.goldmark.renderer]
+        unsafe = true
+    [markup.tableOfContents]
+        startLevel = 1
+        endLevel = 4
+
+[params]
+    mainSections = ["posts"]
+    rssFullContent = true
+    favicon = "/favicon.ico"
+    description = "记录安全运维、代码和日常折腾"
+    keywords = ["安全意识", "网络安全", "代码", "运维", "CTF", "末心"]
+
+    [params.sidebar]
+        emoji = "✏️"
+        subtitle = "一个关于技术的小站，分享自己的技术思考和经验。"
+        avatar = "/img/avatar.png"
+
+    [params.footer]
+        since = 2026
+
+    [params.dateFormat]
+        published = ":date_full"
+        lastUpdated = ":date_full"
+
+    [params.article]
+        toc = true
+        readingTime = true
+        headingAnchor = false
+        math = false
+        [params.article.license]
+            enabled = false
+        [params.article.list]
+            showTags = true
+
+    [params.colorScheme]
+        toggle = true
+        default = "auto"
+
+    [params.widgets]
+        homepage = [
+            { type = "search" },
+            { type = "categories", params = { limit = 10 } },
+            { type = "tag-cloud", params = { limit = 20 } },
+        ]
+        page = [{ type = "toc" }]
+
+    [params.comments]
+        enabled = false
+
+[[social]]
+    identifier = "github"
+    name = "GitHub"
+    url = "https://github.com/Moxin1044"
+    [social.params]
+        icon = "brand-github"
+
+[[menu.main]]
+    identifier = "home"
+    name = "首页"
+    url = "/"
+    weight = -90
+    [menu.main.params]
+        icon = "home"
+
+[[menu.main]]
+    identifier = "categories"
+    name = "分类"
+    url = "/categories/"
+    weight = -50
+    [menu.main.params]
+        icon = "categories"
+
+[[menu.main]]
+    identifier = "tags"
+    name = "标签"
+    url = "/tags/"
+    weight = -40
+    [menu.main.params]
+        icon = "tag"
